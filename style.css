@@ -200,12 +200,12 @@ footer {
 }
 
 /* Animation */
-@keyframes eintragEinblenden {
-    from {
-        opacity: 0;
+@keyframes einblenden {
+    0% {
+        opacity: 1;
         transform: translateY(10px);
     }
-    to {
+    100% {
         opacity: 1;
         transform: translateY(0);
     }
@@ -213,13 +213,13 @@ footer {
 
 .log-item {
     background-color: #1e293b;
+    color: #f8fafc;
     border-left: 4px solid #f59e0b;
     padding: 0.75rem 1rem;
     border-radius: 4px;
-    opacity: 0;
-    animation: eintragEinblenden 0.6s ease-out forwards;
+    opacity: 1;
+    animation: einblenden 0.6s ease-out forwards;
 }
-
 
 .item-1 { animation-delay: 1.5s; }
 .item-2 { animation-delay: 2.5s; }
