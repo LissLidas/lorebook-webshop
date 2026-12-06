@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de"> <!--Wichtig für WCAG: Seite auf Deutsch--->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoreBook – Spoilerfreies Gaming-Tagebuch | GameHelpers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WCAG-Pflicht: Unsichtbarer Link für Tastatur-Nutzer --->
+<a href="#hauptinhalt" class="skip-link">Zum Hauptinhalt springen</a>
+
+<!---Kopfbereich mit Logo/Titel und Navigation -->
+<header>
+    <div class="container header-inner">
+        <a href="index.html" class="brand">
+            <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M8 14 C18 14, 28 16, 32 20 L32 52 C28 48, 18 46, 8 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+                <path d="M56 14 C46 14, 36 16, 32 20 L32 52 C36 48, 46 46, 56 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+                <polygon points="40,16 48,16 48,34 44,30 40,34" fill="#f59e0b"/>
+            </svg>
+            LoreBook
+        </a>
+
+        <nav aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="index.html">Shop</a></li>
+                <li><a href="about.html" aria-current="page">About Us &amp; Marken</a></li>
+                <li><a href="lizenz.html">Lizenz</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<main id="hauptinhalt" class="container">
+    <h1>Über uns – GameHelpers Software OG</h1>
+
+    <section class="card">
+        <h2>Wer wir sind</h2>
+        <p>
+            Wir sind die <strong>GameHelpers Software OG</strong>, ein unabhängiges Software-Start-up
+            mit Sitz in <strong>Wien</strong>. Unser Team besteht aktuell aus <strong>3 Mitarbeiter:innen</strong>.
+        </p>
+        <p>
+            Unser Ziel ist es, nützliche Desktop-Tools für Gamer:innen zu entwickeln, die echte
+            Alltagsprobleme lösen – lokal, ressourcenschonend und ohne unnötigen Cloud-Zwang.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Unsere Marken (Aufgabe 3)</h2>
+        <h3>1. Wortmarke: „LoreBook“</h3>
+        <p>
+            Der Name verbindet „Lore“ (Hintergrundgeschichte eines Spiels) mit „Book“ (Nachschlagewerk)
+            und steht für unser spoilerfreies Spielstand-Tagebuch.
+        </p>
+
+        <h3>2. Bildmarke</h3>
+        <svg width="80" height="80" viewBox="0 0 64 64" role="img" aria-label="Bildmarke von LoreBook: stilisiertes aufgeklapptes Buch mit Lesezeichen">
+            <path d="M8 14 C18 14, 28 16, 32 20 L32 52 C28 48, 18 46, 8 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+            <path d="M56 14 C46 14, 36 16, 32 20 L32 52 C36 48, 46 46, 56 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+            <polygon points="40,16 48,16 48,34 44,30 40,34" fill="#f59e0b"/>
+        </svg>
+        <p>
+            Das Symbol zeigt ein aufgeklapptes Buch ohne Textzusatz. Das goldene Lesezeichen symbolisiert
+            den genauen Speicherpunkt, an dem der Spielstand festgehalten wird.
+        </p>
+
+        <h3>3. Klangmarke</h3>
+        <audio controls>
+            <source src="media/klangmarke.wav" type="audio/wav">
+            Dein Browser unterstützt das Audio-Element nicht.
+        </audio>
+        <p><small><strong>Hörbeschreibung:</strong> Kurzer Soundeffekt (ca. 2 Sekunden) als akustisches Erkennungszeichen von LoreBook.</small></p>
+        <p>Dieser Sound ertönt beim Start der Anwendung und beim Erstellen eines neuen Recaps.</p>
+
+        <h3>Nizza-Klassen &amp; Markenrecherche</h3>
+        <ul>
+            <li><strong>Klasse 9:</strong> Herunterladbare Computersoftware (Desktop-Anwendung zur Spielstand- und Textanalyse).</li>
+            <li><strong>Klasse 42:</strong> Entwurf, Entwicklung und Wartung von Computersoftware.</li>
+        </ul>
+        <p>
+            <strong>Markenrechtliche Prüfung:</strong> Über <em>EUIPO eSearch</em>, <em>TMview</em> und <em>seeip</em>
+            wurde geprüft, dass keine identischen Marken für lokale OCR-Spielstand-Software in Klasse 9 vorliegen.
+            Durch die eigene geometrische Bildgestaltung und den spezifischen Klang besteht zudem keine
+            Verwechslungsgefahr mit gedruckten Büchern (Klasse 16).
+        </p>
+    </section>
+</main>
+
+<!-- Fußzeile mit rechtlichen Pflichtseiten -->
+<footer>
+    <div class="container">
+        <p>&copy; 2026 GameHelpers Software OG · Wien</p>
+        <nav aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+                <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+                <li><a href="urheberrecht.html">Medien & Urheberrecht</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+</body>
+</html>
