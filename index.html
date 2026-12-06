@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de"> <!-- Wichtig für WCAG: Seite auf Deutsch-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoreBook – Spoilerfreies Gaming-Tagebuch | GameHelpers</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WCAG-Pflicht: Unsichtbarer Link für Tastatur-Nutzer -->
+<a href="#hauptinhalt" class="skip-link">Zum Hauptinhalt springen</a>
+
+<!-- Kopfbereich mit Logo/Titel und Navigation -->
+<header>
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+                    <path d="M8 14 C18 14, 28 16, 32 20 L32 52 C28 48, 18 46, 8 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+                    <path d="M56 14 C46 14, 36 16, 32 20 L32 52 C36 48, 46 46, 56 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+                    <polygon points="40,16 48,16 48,34 44,30 40,34" fill="#f59e0b"/>
+                </svg>
+                LoreBook
+            </a>
+            <nav aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Shop</a></li>
+                    <li><a href="about.html">About Us & Marken</a></li>
+                    <li><a href="lizenz.html">Lizenz</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+         </div>
+</header>
+
+<!-- Hauptinhalt -->
+<main id="hauptinhalt" class="container">
+    <section class="hero">
+        <h1>Dein Spielstand. Deine Story. Null Spoiler.</h1>
+        <p>
+            <strong>LoreBook</strong> läuft lokal im Hintergrund, merkt sich Quests, NPCs und Fundorte
+            bis zu deinem letzten Speicherpunkt und erstellt dir nach langen Spielpausen ein persönliches Recap.
+        </p>
+        <a href="#download" class="btn">Kostenlos testen</a>
+    </section>
+
+    <section id="download">
+        <h2>Versionen &amp; Preise</h2>
+        <div class="pricing-grid">
+
+            <article class="card pricing-card">
+                <div>
+                    <h3>LoreBook Free</h3>
+                    <p class="price">0,00 €</p>
+                    <p>Ideal zum Ausprobieren für dein aktuelles Hauptspiel.</p>
+                    <ul>
+                        <li>1 aktives Spielprofil</li>
+                        <li>Lokale OCR-Texterkennung (100 % offline)</li>
+                        <li>Automatische Quest- &amp; NPC-Übersicht</li>
+                        <li>Spoilerfreies „Was bisher geschah“-Recap</li>
+                    </ul>
+                </div>
+                <button type="button" class="btn btn-secondary" onclick="zeigeShopHinweis('free')">Kostenlos laden</button>
+            </article>
+
+            <article class="card pricing-card">
+                <div>
+                    <h3>LoreBook Pro</h3>
+                    <p class="price">14,99 € <span>einmalig</span></p>
+                    <p>Für alle, die mehrere Story-Games parallel spielen.</p>
+                    <ul>
+                        <li>Unbegrenzte Spielprofile</li>
+                        <li>Alle Funktionen aus LoreBook Free</li>
+                        <li>Durchsuchbare eigene Notizen &amp; Karten-Pins</li>
+                        <li>Export als PDF- oder Markdown-Tagebuch</li>
+                    </ul>
+                </div>
+                <button type="button" class="btn" onclick="zeigeShopHinweis('pro')">Lizenz kaufen</button>
+            </article>
+
+        </div>
+
+        <div id="shop-hinweis" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+    </section>
+
+    </section>
+    <section class="card" aria-labelledby="demo-heading">
+        <h2 id="demo-heading">Live-Vorschau: So loggt LoreBook mit</h2>
+        <p>
+            Während du spielst, erkennt LoreBook relevante Ereignisse automatisch –
+            hier eine animierte Vorschau eines automatisch erstellten Recaps:
+        </p>
+
+        <!-- Animation -->
+        <div class="demo-window" role="region" aria-label="Animierte Programmvorschau von LoreBook">
+            <div class="demo-header">
+                <span class="demo-dot" aria-hidden="true"></span>
+                <span>LoreBook Desktop · Profil: „Schatten der Zitadelle“ (Speicherpunkt #14)</span>
+            </div>
+
+            <ul class="demo-log">
+                <li class="log-item item-1">
+                    <strong>Quest aktualisiert:</strong> „Der versunkene Turm“ – Eisenschlüssel beim Schmied erhalten.
+                </li>
+                <li class="log-item item-2">
+                    <strong>NPC-Hinweis:</strong> Archivar Vaelen erwähnt einen Geheimgang hinter der Bibliothek.
+                </li>
+                <li class="log-item item-3">
+                    <strong>Spoiler-Schutz aktiv:</strong> Einträge ab Kapitel 3 bleiben verborgen (aktueller Stand: Kapitel 2).
+                </li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<!-- Fußzeile mit rechtlichen Pflichtseiten -->
+<footer>
+    <div class="container">
+        <p>&copy; 2026 GameHelpers Software OG · Wien</p>
+        <nav aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+                <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+                <li><a href="urheberrecht.html">Medien & Urheberrecht</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+<script>
+    function zeigeShopHinweis(paket) {
+        const box = document.getElementById("shop-hinweis");
+        const schliessenX = '<button type="button" class="close-x" onclick="schliesseShopHinweis()" aria-label="Hinweis schließen">&times;</button>';
+
+        if (paket === "free") {
+            box.innerHTML = '<div><strong>Download-Vorschau (LoreBook Free):</strong> Der Installer für Windows (64-Bit) würde jetzt gestartet werden. Es gelten unsere <a href="lizenz.html">Lizenzbedingungen</a>.</div>' + schliessenX;
+        } else {
+            box.innerHTML = '<div><strong>Bestell-Vorschau (LoreBook Pro – 14,99 € einmalig):</strong> Lizenzschlüssel ausgewählt. Hinweis: Da dies ein Studierendenprojekt ist, wird kein echter Kauf ausgelöst. Details findest du in den <a href="lizenz.html">Lizenzbedingungen</a>.</div>' + schliessenX;
+        }
+        box.hidden = false;
+        box.focus();
+    }
+
+    function schliesseShopHinweis() {
+        const box = document.getElementById("shop-hinweis");
+        box.hidden = true;
+    }
+</script>
+</body>
+</html>
