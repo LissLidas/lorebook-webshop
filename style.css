@@ -202,12 +202,12 @@ footer {
 /* Animation */
 @keyframes einblenden {
     0% {
-        opacity: 1;
-        transform: translateY(10px);
+        background-color: #334155;
+        transform: scale(0.985);
     }
     100% {
-        opacity: 1;
-        transform: translateY(0);
+        background-color: #1e293b;
+        transform: scale(1);
     }
 }
 
@@ -217,14 +217,13 @@ footer {
     border-left: 4px solid #f59e0b;
     padding: 0.75rem 1rem;
     border-radius: 4px;
-    opacity: 1;
-    animation: einblenden 0.6s ease-out forwards;
+    transform-origin: left center;
+    animation: einblenden 0.5s ease-out both;
 }
 
-.item-1 { animation-delay: 1.5s; }
-.item-2 { animation-delay: 2.5s; }
-.item-3 { animation-delay: 3.5s; }
-
+.item-1 { animation-delay: 1.2s; }
+.item-2 { animation-delay: 2.1s; }
+.item-3 { animation-delay: 3.0s; }
 
 @media (prefers-reduced-motion: reduce) {
     .log-item {
