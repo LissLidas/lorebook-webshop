@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt &amp; Support | GameHelpers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#hauptinhalt" class="skip-link">Zum Hauptinhalt springen</a>
+
+<header>
+    <div class="container header-inner">
+        <a href="index.html" class="brand">
+            <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M8 14 C18 14, 28 16, 32 20 L32 52 C28 48, 18 46, 8 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+                <path d="M56 14 C46 14, 36 16, 32 20 L32 52 C36 48, 46 46, 56 46 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+                <polygon points="40,16 48,16 48,34 44,30 40,34" fill="#f59e0b"/>
+            </svg>
+            LoreBook
+        </a>
+        <nav aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="index.html">Shop</a></li>
+                <li><a href="about.html">About Us &amp; Marken</a></li>
+                <li><a href="lizenz.html">Lizenz</a></li>
+                <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="hauptinhalt" class="container">
+    <h1>Kontakt &amp; Support</h1>
+    <p>
+        Du hast Fragen zu <strong>LoreBook</strong>, benötigst Hilfe bei deiner Pro-Lizenz oder
+        möchtest eine Barriere melden? Schreib uns direkt.
+    </p>
+
+    <section class="card">
+        <h2>Kontaktdaten</h2>
+        <p>
+            <strong>GameHelpers Software OG</strong><br>
+            Musterstraße 12/4, 1040 Wien, Österreich<br>
+            E-Mail: <a href="mailto:support@gamehelpers-lorebook.at">support@gamehelpers-lorebook.at</a><br>
+            Supportzeiten: Montag bis Freitag, 09:00–17:00 Uhr
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Nachricht senden</h2>
+        <p><small>Pflichtfelder sind mit einem Sternchen (*) gekennzeichnet.</small></p>
+
+        <form id="kontakt-formular">
+            <div class="form-group">
+                <label for="kontakt-name">Dein Name *</label>
+                <input type="text" id="kontakt-name" name="name" autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="kontakt-email">Deine E-Mail-Adresse *</label>
+                <input type="email" id="kontakt-email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="kontakt-thema">Anliegen</label>
+                <select id="kontakt-thema" name="thema">
+                    <option value="support">Technischer Support zu LoreBook</option>
+                    <option value="lizenz">Frage zu LoreBook Pro / Lizenz</option>
+                    <option value="barrierefreiheit">Feedback zur Barrierefreiheit</option>
+                    <option value="sonstiges">Sonstiges Anliegen</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="kontakt-nachricht">Nachricht *</label>
+                <textarea id="kontakt-nachricht" name="nachricht" rows="5" required></textarea>
+            </div>
+
+            <p>
+                <small>
+                    Mit dem Absenden erklärst du dich mit der Verarbeitung deiner Angaben gemäß unserer
+                    <a href="datenschutz.html">Datenschutzerklärung</a> einverstanden.
+                </small>
+            </p>
+
+            <button type="submit" class="btn">Nachricht absenden</button>
+        </form>
+
+        <div id="kontakt-bestaetigung" class="form-status" role="status" aria-live="polite" hidden>
+            <strong>Vielen Dank für deine Nachricht!</strong> Wir haben deine Anfrage erhalten und melden
+            uns werktags innerhalb von 24 Stunden per E-Mail bei dir.
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 GameHelpers Software OG · Wien</p>
+        <nav aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+                <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+                <li><a href="urheberrecht.html">Medien &amp; Urheberrecht</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<script>
+    document.getElementById("kontakt-formular").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const statusBox = document.getElementById("kontakt-bestaetigung");
+        statusBox.hidden = false;
+        this.reset();
+        statusBox.focus();
+    });
+</script>
+
+</body>
+</html>
